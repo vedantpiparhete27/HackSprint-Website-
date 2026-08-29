@@ -2,6 +2,9 @@
   "name": "MediFlow-queue-tracker",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": "22.23.1"
+  },
   "scripts": {
     "dev": "next dev -p 3000",
     "build": "next build",
